@@ -6,7 +6,7 @@ title: Hỗ trợ — Bạn Vít
 
 Bạn Vít là app trên thanh menu của máy Mac (macOS 14 trở lên): một dải Dock ở cạnh dưới màn hình với đồng hồ, lịch âm, thời tiết, nhạc, Pomodoro, chỉ số máy, cùng Vít — robot pixel nhắc bạn uống nước, vận động và làm việc đúng giờ. Không quảng cáo, không tài khoản.
 
-- [Chính sách quyền riêng tư](privacy/)
+- [Chính sách quyền riêng tư](privacy/) · [English](#english)
 
 ## Câu hỏi thường gặp
 
@@ -36,3 +36,25 @@ Bạn Vít không phải thiết bị y tế và không đưa ra lời khuyên s
 ## Liên hệ
 
 Gặp lỗi hoặc có góp ý: để lại đánh giá trên trang Bạn Vít ở Mac App Store, hoặc mở issue tại [kho mã của trang này trên GitHub](https://github.com/trinhlailaptrinh/ban-vit-legal/issues).
+
+---
+
+<a id="english"></a>
+
+# Support — Bạn Vít (English)
+
+Bạn Vít is a Mac menu bar app (macOS 14 or later): a Dock along the bottom of your screen with a clock, lunar calendar, weather, music, Pomodoro, and system stats, plus Vít, a pixel robot that reminds you to drink water, move, and keep up with your reminders. No ads, no accounts.
+
+- [Privacy Policy](privacy/#english)
+
+- **I opened the app but see nothing?** Bạn Vít has no main window and no icon in the macOS Dock. Its Dock sits at the bottom of your screen; click the robot icon in the menu bar for the menu and Settings.
+- **The Bạn Vít Dock overlaps the macOS Dock?** Turn on “Automatically hide and show the Dock” in System Settings › Desktop & Dock. Settings › General in Bạn Vít has a button that opens that page.
+- **When does Vít remind me to drink or move?** Adjust it in Settings › Habits: water goal, glass size, minutes, and hours. Vít only reminds you while you’re using your Mac. Click Vít while it’s reminding you to confirm.
+- **Vít doesn’t hold up a sign for my reminders?** Allow Bạn Vít to read Reminders in Settings › Privacy. Vít only shows reminders with a due time. Reminders notifications still appear as usual.
+- **The music widget shows nothing?** It reads Apple Music and Spotify. macOS asks for permission the first time; if you declined, turn it back on in System Settings › Privacy & Security › Automation.
+- **Open at login?** Turn on “Open at Login” in Settings › General (off by default).
+- **What happens to my data if I delete the app?** Your water log, movement breaks, and settings live only on your Mac and are deleted with the app.
+
+Bạn Vít is not a medical device and does not give health advice.
+
+**Contact.** Report problems or send feedback by leaving a review on the Mac App Store, or by [opening an issue on GitHub](https://github.com/trinhlailaptrinh/ban-vit-legal/issues).

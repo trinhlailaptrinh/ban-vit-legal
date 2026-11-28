@@ -52,3 +52,57 @@ Khi chính sách thay đổi, ngày cập nhật ở đầu trang sẽ đổi th
 ## 7. Liên hệ
 
 Câu hỏi về quyền riêng tư: mở issue tại https://github.com/trinhlailaptrinh/ban-vit-legal/issues
+
+---
+
+<a id="english"></a>
+
+# Privacy Policy — Bạn Vít (English)
+
+Last updated: November 28, 2026
+
+Bạn Vít ("the App") is a Mac menu bar app: a Dock along the bottom of your screen with widgets, and Vít, a pixel robot that reminds you to drink water, move, and keep up with your reminders. The App has no accounts, no servers of its own, and no ads.
+
+## 1. Summary
+
+- The App **does not collect** personal information and sends no personal data to the developer.
+- The App **contains no** analytics, advertising, or tracking, including from third parties.
+- The App **does not use your Mac’s location**. Weather is fetched for the city you choose.
+- All App data stays on your Mac, inside the App’s sandbox, and is deleted when you remove the App.
+
+## 2. Data stored on your Mac
+
+1. **Settings**: Dock widgets, pinned apps, color theme, water, movement, and Pomodoro settings, weather city.
+2. **Habit log**: water per day (kept for 120 days), movement breaks, the times of each glass and the length of each sitting period (kept for 21 days, for Vít’s weekly tips), and the tips you accepted or dismissed.
+3. **Last known weather**, so the Dock and widget can show weather before a new forecast arrives.
+
+## 3. Information the App reads on your Mac, without storing or sending it
+
+- **Calendars** (with your permission): today’s events, shown on the Dock and used for meeting reminders.
+- **Reminders** (with your permission): reminders that are due, so Vít can hold up a sign; reminders completed in the last 14 days, so Vít can suggest better reminder times. The App changes Reminders only when you ask: marking one completed when you click Vít or the menu, and moving its due time when you apply a tip.
+- **Apple Music and Spotify** (with your permission): the title, artist, and length of the current track, to show and control it on the Dock.
+- **Downloads folder** (read-only): names, dates, and thumbnails of the newest files, for the Downloads widget.
+- **Frontmost app**: the name of the app you’re using at that moment, so Vít can comment on it.
+- **Idle time**: seconds since you last used the keyboard or mouse, so Vít can doze off when you’re away and count movement breaks. The App does not read what you type.
+- **Click position**: only to know whether you clicked Vít.
+- **System stats**: CPU, memory, network, disk space, and battery.
+
+## 4. External services the App uses
+
+- **Apple Weather (WeatherKit)** or **Open-Meteo** (your choice): the App sends the coordinates of the city you chose to get a forecast.
+- **Open-Meteo Geocoding**: when you search for a city, the App sends the text you type.
+- **Spotify album art**: the App downloads cover art from the address provided by the Spotify app.
+
+These requests contain no information that identifies you. They are handled under the privacy policies of Apple, Open-Meteo, and Spotify.
+
+## 5. Children
+
+The App collects no data from anyone, including children.
+
+## 6. Changes
+
+When this policy changes, the date at the top changes too.
+
+## 7. Contact
+
+Questions about privacy: open an issue at https://github.com/trinhlailaptrinh/ban-vit-legal/issues
